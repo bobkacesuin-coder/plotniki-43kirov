@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Надёжные плотники — Кровля, срубы, бани и ремонт | Киров и область</title>
+  <meta name="description" content="Своя бригада плотников и кровельщиков без посредников. Кровля, срубы, бани, дома, пристрои, фундамент, замена полов и лаг. Подбор и закупка материалов с чеками, договор, гарантия, бесплатный выезд. Киров, Стрижи, Лянгасово и вся Кировская область." />
+  <meta name="keywords" content="плотники Киров, кровля Киров, срубы бани Кировская область, замена полов лаг, ремонт крыши Стрижи Лянгасово, бригада плотников без посредников" />
+  <meta name="theme-color" content="#1d2228" />
+
+  <!-- Open Graph (красивое превью при отправке ссылки в ВК и Telegram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:title" content="Надёжные плотники — Кровля, срубы, бани и ремонт" />
+  <meta property="og:description" content="Своя бригада без посредников. Подбор и закупка материалов с чеками, договор, гарантия, бесплатный выезд на осмотр. Киров и Кировская область." />
+
+  <!-- Микроразметка LocalBusiness для Яндекса и Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Надёжные плотники",
+    "description": "Плотницкие работы, кровля, срубы, бани, дома, пристрои, фундамент, замена полов и лаг, мелкий ремонт, техосмотр конструкций. Подбор и закупка материалов с чеками.",
+    "areaServed": ["Киров", "Стрижи", "Лянгасово", "Кировская область"],
+    "priceRange": "Договорная, бесплатный выезд на осмотр",
+    "telephone": "+7-999-225-17-09"
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f7f4ee;
+      --surface: #ffffff;
+      --dark: #1d2228;
+      --dark-2: #262d36;
+      --text: #1f2328;
+      --muted: #5a6270;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-light: #fef3c7;
+      --ok: #15803d;
+      --ok-bg: #f0fdf4;
+      --bad: #b91c1c;
+      --bad-bg: #fef2f2;
+      --border: #e4ded3;
+      --radius: 14px;
+      --shadow: 0 10px 28px rgba(29, 34, 40, 0.08);
+      --max: 1140px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 16px;
+      overflow-x: hidden;
+      padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+    }
+    @media (min-width: 769px) { body { padding-bottom: 0; } }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    button { font-family: inherit; touch-action: manipulation; }
+    section[id], div[id] { scroll-margin-top: 78px; }
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 18px; }
+
+    /* Шапка */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(29, 34, 40, 0.96);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 68px;
+    }
+    .brand { display: flex; flex-direction: column; line-height: 1.18; min-width: 0; }
+    .brand strong { font-size: 1.06rem; letter-spacing: 0.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand span { font-size: 0.75rem; color: #cbd5e1; white-space: nowrap; }
+    .nav-links {
+      display: none;
+      gap: 18px;
+      font-size: 0.93rem;
+      color: #e2e8f0;
+    }
+    .nav-links a:hover { color: #fbbf24; }
+    @media (min-width: 920px) { .nav-links { display: flex; } }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .phone-top {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: #fbbf24;
+      white-space: nowrap;
+    }
+    @media (max-width: 480px) {
+      .phone-top { display: none; }
+    }
+
+    /* Кнопки */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.14s ease, background 0.15s ease, border-color 0.15s ease;
+      text-align: center;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(217, 119, 6, 0.34);
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.09);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.34);
+    }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.18); }
+    .btn-light {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-light:hover { border-color: var(--accent); color: var(--accent-hover); }
+    .btn-sm { padding: 9px 14px; font-size: 0.9rem; }
+
+    /* Первый экран */
+    .hero {
+      background:
+        radial-gradient(circle at 82% 18%, rgba(217, 119, 6, 0.28), transparent 52%),
+        linear-gradient(135deg, #171b20 0%, #262018 100%);
+      color: #fff;
+      padding: 54px 0 60px;
+    }
+    .hero-grid {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+    }
+    @media (min-width: 860px) {
+      .hero-grid { grid-template-columns: 1.25fr 0.75fr; padding: 14px 0; }
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.15);
+      color: #fcd34d;
+      border: 1px solid rgba(251, 191, 36, 0.38);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-size: clamp(1.85rem, 4.3vw, 3.05rem);
+      line-height: 1.15;
+      margin-bottom: 16px;
+      letter-spacing: -0.4px;
+    }
+    .hero h1 span { color: #fbbf24; }
+    .hero p.lead {
+      font-size: 1.07rem;
+      color: #e5e7eb;
+      max-width: 600px;
+      margin-bottom: 24px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+    .hero-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      font-size: 0.93rem;
+      color: #e2e8f0;
+    }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+    .hero-card h2 {
+      font-size: 1.24rem;
+      margin-bottom: 8px;
+      color: #fcd34d;
+    }
+    .hero-card p { font-size: 0.94rem; color: #e2e8f0; margin-bottom: 14px; }
+    .hero-card ul { list-style: none; display: grid; gap: 8px; font-size: 0.92rem; margin-bottom: 18px; }
+    .hero-card li::before { content: "✓ "; color: #fbbf24; font-weight: 800; }
+
+    /* Полоса доверия */
+    .trust-strip {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      text-align: center;
+    }
+    @media (min-width: 768px) { .trust-grid { grid-template-columns: repeat(4, 1fr); } }
+    .trust-item strong {
+      display: block;
+      font-size: 1.38rem;
+      color: var(--accent-hover);
+      line-height: 1.2;
+    }
+    .trust-item span { font-size: 0.88rem; color: var(--muted); }
+
+    /* Общие секции */
+    section { padding: 54px 0; }
+    .section-head { margin-bottom: 26px; max-width: 700px; }
+    .section-head h2 {
+      font-size: clamp(1.48rem, 3vw, 2.15rem);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+    .section-head p { color: var(--muted); font-size: 1rem; }
+
+    /* Услуги */
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: var(--accent-light);
+      color: var(--accent-hover);
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+      font-weight: 700;
+    }
+    .card h3 { font-size: 1.16rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
+    .card ul { list-style: none; display: grid; gap: 6px; font-size: 0.91rem; margin-bottom: 16px; }
+    .card ul li::before { content: "• "; color: var(--accent); font-weight: 900; }
+
+    /* Интерактивный квиз-фильтр */
+    .quiz-wrap {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 18px;
+      padding: 28px 20px;
+      box-shadow: var(--shadow);
+    }
+    @media (min-width: 768px) { .quiz-wrap { padding: 38px; } }
+    .quiz-grid { display: grid; gap: 18px; }
+    @media (min-width: 820px) { .quiz-grid { grid-template-columns: 1fr 1fr; } }
+    .field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 7px;
+      color: #fcd34d;
+    }
+    .field select, .field input, .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-size: 1rem;
+      outline: none;
+    }
+    .field select:focus, .field input:focus, .field textarea:focus {
+      border-color: #fbbf24;
+    }
+    .field select option { color: #111; background: #fff; }
+    .field textarea { min-height: 82px; resize: vertical; }
+    .area-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+    .chip {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #e2e8f0;
+      font-size: 0.8rem;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .chip:hover { border-color: #fbbf24; color: #fcd34d; }
+    .quiz-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .quiz-actions .btn { flex: 1 1 200px; }
+    .quiz-note {
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      margin-top: 12px;
+    }
+    .copy-feedback {
+      display: inline-block;
+      margin-left: 8px;
+      color: #86efac;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Галерея работ */
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.91rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--dark);
+      color: #fff;
+      border-color: var(--dark);
+    }
+    .gallery-grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+    }
+    .work-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .work-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+    .work-card.hidden { display: none; }
+    .work-photo {
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(135deg, #334155, #1e293b);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #e2e8f0;
+      padding: 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .work-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .work-fallback {
+      display: none;
+      padding: 16px;
+      font-size: 0.9rem;
+      color: #e2e8f0;
+    }
+    .work-photo.is-missing .work-fallback { display: block; }
+    .work-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      background: rgba(29, 34, 40, 0.85);
+      color: #fcd34d;
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .work-info { padding: 14px 16px; }
+    .work-info strong { display: block; font-size: 1rem; margin-bottom: 3px; }
+    .work-info span { font-size: 0.87rem; color: var(--muted); }
+
+    /* Сравнение */
+    .compare-grid { display: grid; gap: 18px; grid-template-columns: 1fr; }
+    @media (min-width: 768px) { .compare-grid { grid-template-columns: 1fr 1fr; } }
+    .compare-box {
+      border-radius: var(--radius);
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .compare-box.good { border: 2px solid var(--ok); background: var(--ok-bg); }
+    .compare-box.bad { border: 1px solid #fecaca; background: var(--bad-bg); }
+    .compare-box h3 { margin-bottom: 14px; font-size: 1.18rem; }
+    .compare-box ul { list-style: none; display: grid; gap: 10px; font-size: 0.95rem; }
+    .compare-box.good li::before { content: "✓ "; color: var(--ok); font-weight: 900; }
+    .compare-box.bad li::before { content: "✕ "; color: var(--bad); font-weight: 900; }
+
+    /* Шаги */
+    .steps {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      margin-bottom: 12px;
+    }
+    .step h3 { font-size: 1.04rem; margin-bottom: 6px; }
+    .step p { font-size: 0.92rem; color: var(--muted); }
+
+    /* FAQ */
+    .faq-list { display: grid; gap: 10px; max-width: 820px; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 17px 20px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-a {
+      display: none;
+      padding: 0 20px 17px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+    .faq-icon { font-size: 1.3rem; color: var(--accent); transition: transform 0.15s ease; }
+
+    /* Контакты */
+    .contacts-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 18px;
+      padding: 32px 22px;
+      display: grid;
+      gap: 24px;
+    }
+    @media (min-width: 800px) { .contacts-box { grid-template-columns: 1.15fr 0.85fr; padding: 40px; } }
+    .social-grid {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      margin-top: 14px;
+    }
+    .social-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fff;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      text-align: center;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .social-btn:hover { background: rgba(251, 191, 36, 0.22); border-color: #fbbf24; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+      padding: 20px 0 34px;
+    }
+
+    /* Плавающая мобильная панель */
+    .mobile-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      background: var(--dark);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 769px) { .mobile-bar { display: none; } }
+
+    /* Лайтбокс */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(0, 0, 0, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: 820px;
+      width: 100%;
+      background: var(--dark);
+      color: #fff;
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      background: rgba(0, 0, 0, 0.65);
+      color: #fff;
+      border: none;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      font-size: 1.3rem;
+      cursor: pointer;
+    }
+    .lightbox-body { padding: 16px 20px; }
+    .lightbox-img { width: 100%; max-height: 70vh; object-fit: contain; background: #111; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="#top" class="brand">
+        <strong>Надёжные плотники</strong>
+        <span>Киров • Область • Межрегион</span>
+      </a>
+      <nav class="nav-links" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#works">Фото работ</a>
+        <a href="#quiz">Заявка</a>
+        <a href="#compare">Почему мы</a>
+        <a href="#faq">Вопросы</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:+79992251709" class="phone-top js-phone-href js-phone-text">+7 (999) 225-17-09</a>
+        <a href="#quiz" class="btn btn-primary btn-sm">Заказать осмотр</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Своя бригада • Без посредников и переплат</span>
+          <h1>Плотницкие работы, <span>кровля, срубы и бани</span> под ключ с гарантией</h1>
+          <p class="lead">
+            Работаем по договору в Кирове, Стрижах, Лянгасово, СНТ и по всей Кировской области.
+            Помогаем с подбором и закупкой материалов с чеками. На крупные объекты выезжаем в соседние регионы по договорённости.
+          </p>
+          <div class="hero-cta">
+            <a href="#quiz" class="btn btn-primary">Рассчитать выезд и сроки</a>
+            <a href="tel:+79992251709" class="btn btn-outline js-phone-href">Позвонить мастеру</a>
+          </div>
+          <div class="hero-points">
+            <div>✅ Бесплатный выезд на осмотр</div>
+            <div>✅ Закупка материалов с чеками</div>
+            <div>✅ Договор и гарантия</div>
+            <div>✅ От мелкого ремонта до дома</div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h2>Быстрый осмотр по фото</h2>
+          <p>Не тратьте неделю на ожидание — поможем понять объём и сроки сразу.</p>
+          <ul>
+            <li>Укажите район и 2–3 фото/видео</li>
+            <li>Подберём материалы без лишних трат</li>
+            <li>Назначим бесплатный выезд на замер</li>
+            <li>Смету, чеки и гарантию фиксируем</li>
+          </ul>
+          <a href="#contacts" class="btn btn-primary" style="width:100%;">Написать напрямую</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ПОЛОСА ДОВЕРИЯ -->
+    <div class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>0 ₽</strong>
+          <span>Наценка посредников</span>
+        </div>
+        <div class="trust-item">
+          <strong>Чеки</strong>
+          <span>Подбор и закупка материалов</span>
+        </div>
+        <div class="trust-item">
+          <strong>Договор</strong>
+          <span>Сроки и гарантия на работы</span>
+        </div>
+        <div class="trust-item">
+          <strong>Вся область</strong>
+          <span>+ другие регионы на объём</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- УСЛУГИ -->
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Что мы делаем</h2>
+          <p>Берёмся и за крупное строительство под ключ, и за аккуратный ремонт для дома, дачи или СНТ.</p>
+        </div>
+
+        <div class="grid">
+          <article class="card">
+            <div>
+              <div class="card-icon">⌂</div>
+              <h3>Кровля и крыши</h3>
+              <p>Надёжная крыша, которая не течёт и держит снеговую нагрузку.</p>
+              <ul>
+                <li>Монтаж новой кровли с нуля</li>
+                <li>Ремонт и перекрытие старых крыш</li>
+                <li>Замена стропил и обрешётки</li>
+              </ul>
+            </div>
+            <a href="#quiz" class="btn btn-light btn-sm js-pick-service" data-service="Кровля / крыша">Уточнить по кровле</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-icon">🪵</div>
+              <h3>Срубы, бани, дома</h3>
+              <p>Сборка и отделка деревянных конструкций по технологии.</p>
+              <ul>
+                <li>Срубы и бани под ключ</li>
+                <li>Дома и пристрои</li>
+                <li>Веранды, террасы, беседки</li>
+              </ul>
+            </div>
+            <a href="#quiz" class="btn btn-light btn-sm js-pick-service" data-service="Сруб / баня / дом">Уточнить по объекту</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-icon">🧱</div>
+              <h3>Фундамент и полы</h3>
+              <p>Укрепляем основание и меняем сгнившие элементы без лишних затрат.</p>
+              <ul>
+                <li>Устройство и ремонт фундамента</li>
+                <li>Замена полов, лаг и нижних венцов</li>
+                <li>Утепление и выравнивание</li>
+              </ul>
+            </div>
+            <a href="#quiz" class="btn btn-light btn-sm js-pick-service" data-service="Фундамент / замена полов">Уточнить по ремонту</a>
+          </article>
+
+          <article class="card">
+            <div>
+              <div class="card-icon">🛠</div>
+              <h3>Материалы, ремонт и осмотр</h3>
+              <p>Берём на себя снабжение, мелкий ремонт и проверку конструкций перед сезоном.</p>
+              <ul>
+                <li>Подбор и закупка материалов с чеками</li>
+                <li>Плотницкие работы по дому и СНТ</li>
+                <li>Техосмотр конструкций и кровли</li>
+              </ul>
+            </div>
+            <a href="#quiz" class="btn btn-light btn-sm js-pick-service" data-service="Мелкий ремонт / осмотр">Заказать осмотр</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ИНТЕРАКТИВНЫЙ КВИЗ-ФИЛЬТР -->
+    <section id="quiz">
+      <div class="container">
+        <div class="quiz-wrap">
+          <div class="section-head" style="margin-bottom:22px;">
+            <h2>Быстрая заявка на осмотр или расчёт выезда</h2>
+            <p style="color:#cbd5e1;">Заполните 3 пункта — сайт соберёт готовое сообщение для Telegram или группы ВК.</p>
+          </div>
+
+          <div class="quiz-grid">
+            <div class="field">
+              <label for="q-service">1. Какая работа нужна?</label>
+              <select id="q-service">
+                <option value="Кровля / крыша">Кровля (монтаж, ремонт, перекрытие)</option>
+                <option value="Сруб / баня / дом">Сруб, баня, дом или пристрой</option>
+                <option value="Фундамент / замена полов">Фундамент, замена полов или лаг</option>
+                <option value="Мелкий ремонт / осмотр">Мелкий ремонт / техосмотр</option>
+                <option value="Другое">Другая плотницкая задача</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="q-area">2. Где находится объект?</label>
+              <input id="q-area" type="text" placeholder="Например: Киров, Стрижи, Лянгасово, СНТ..." />
+              <div class="area-chips">
+                <button type="button" class="chip js-chip" data-area="Киров">Киров</button>
+                <button type="button" class="chip js-chip" data-area="Стрижи">Стрижи</button>
+                <button type="button" class="chip js-chip" data-area="Лянгасово">Лянгасово</button>
+                <button type="button" class="chip js-chip" data-area="Кировская область">Область</button>
+                <button type="button" class="chip js-chip" data-area="Соседний регион">Другой регион</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-urgency">3. Когда планируете начать?</label>
+              <select id="q-urgency">
+                <option value="Срочно (в ближайшие дни)">Срочно (в ближайшие дни)</option>
+                <option value="В этом месяце">В этом месяце</option>
+                <option value="В следующем сезоне / прицениваюсь">В следующем сезоне / пока прицениваюсь</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="q-note">4. Коротко о задаче (необязательно)</label>
+              <textarea id="q-note" placeholder="Размеры, текущее состояние, есть ли фото/видео..."></textarea>
+            </div>
+          </div>
+
+          <div class="quiz-actions">
+            <button type="button" class="btn btn-primary" id="btn-send-vk">Написать в группу ВК</button>
+            <button type="button" class="btn btn-outline" id="btn-send-tg">Отправить в Telegram</button>
+            <button type="button" class="btn btn-outline" id="btn-copy-msg">Скопировать текст</button>
+            <a href="tel:+79992251709" class="btn btn-outline js-phone-href">Позвонить</a>
+          </div>
+          <p class="quiz-note">
+            Итоговую смету не называем «вслепую» — её честно считает мастер после осмотра объекта или по вашим фото/видео.
+            <span id="copy-feedback" class="copy-feedback" aria-live="polite"></span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ФОТО РАБОТ -->
+    <section id="works">
+      <div class="container">
+        <div class="section-head">
+          <h2>Наши работы</h2>
+          <p>Реальные объекты. Нажмите на карточку, чтобы открыть фото крупнее.</p>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Фильтр работ">
+          <button class="filter-btn active" data-filter="all" type="button">Все</button>
+          <button class="filter-btn" data-filter="roof" type="button">Кровля</button>
+          <button class="filter-btn" data-filter="wood" type="button">Срубы и бани</button>
+          <button class="filter-btn" data-filter="repair" type="button">Полы и ремонт</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="work-card" data-cat="roof" data-title="Замена кровли — пос. Стрижи" data-desc="Демонтаж старого покрытия, усиление обрешётки, монтаж новой кровли.">
+            <div class="work-photo">
+              <span class="work-tag">Кровля</span>
+              <img src="foto1.jpg" data-candidates="foto1.jpg,foto1.jpeg,foto1.png,foto1.webp,FOTO1.jpg" alt="Замена кровли в Стрижах" loading="lazy" />
+              <div class="work-fallback">Фото не найдено в папке рядом с сайтом</div>
+            </div>
+            <div class="work-info">
+              <strong>Замена кровли</strong>
+              <span>пос. Стрижи • Ремонт и перекрытие</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-cat="wood" data-title="Баня / сруб под ключ" data-desc="Сборка сруба, кровля, полы и подготовка к эксплуатации.">
+            <div class="work-photo">
+              <span class="work-tag">Срубы и бани</span>
+              <img src="foto2.jpg" data-candidates="foto2.jpg,foto2.jpeg,foto2.png,foto2.webp,FOTO2.jpg" alt="Баня и сруб под ключ" loading="lazy" />
+              <div class="work-fallback">Фото не найдено в папке рядом с сайтом</div>
+            </div>
+            <div class="work-info">
+              <strong>Баня из бруса / сруба</strong>
+              <span>Кировский район • Под ключ</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-cat="repair" data-title="Замена полов и лаг" data-desc="Демонтаж прогнивших досок, установка новых лаг, утепление и настил.">
+            <div class="work-photo">
+              <span class="work-tag">Полы и ремонт</span>
+              <img src="foto3.jpg" data-candidates="foto3.jpg,foto3.jpeg,foto3.png,foto3.webp,FOTO3.jpg" alt="Замена полов и лаг" loading="lazy" />
+              <div class="work-fallback">Фото не найдено в папке рядом с сайтом</div>
+            </div>
+            <div class="work-info">
+              <strong>Замена полов и лаг</strong>
+              <span>Лянгасово • Частный дом</span>
+            </div>
+          </article>
+
+          <article class="work-card" data-cat="wood" data-title="Пристрой и терраса к дому" data-desc="Возведение каркасного пристроя на фундаменте, подведение под общую крышу.">
+            <div class="work-photo">
+              <span class="work-tag">Срубы и бани</span>
+              <img src="foto4.jpg" data-candidates="foto4.jpg,foto4.jpeg,foto4.png,foto4.webp,FOTO4.jpg" alt="Пристрой к дому" loading="lazy" />
+              <div class="work-fallback">Фото не найдено в папке рядом с сайтом</div>
+            </div>
+            <div class="work-info">
+              <strong>Пристрой к дому</strong>
+              <span>Кировская область • СНТ</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- СРАВНЕНИЕ -->
+    <section id="compare" style="padding-top: 16px;">
+      <div class="container">
+        <div class="section-head">
+          <h2>Почему обращаются к нам напрямую</h2>
+        </div>
+        <div class="compare-grid">
+          <div class="compare-box good">
+            <h3>Своя бригада</h3>
+            <ul>
+              <li>Прямая связь с мастером — без диспетчеров-перекупов</li>
+              <li>Подбор и закупка материалов с отчётностью по чекам</li>
+              <li>Честная смета без скрытых доплат по ходу работы</li>
+              <li>Договор и гарантия на выполненные работы</li>
+            </ul>
+          </div>
+          <div class="compare-box bad">
+            <h3>Посредники и случайные бригады</h3>
+            <ul>
+              <li>Наценка 25–40% за офис и менеджеров</li>
+              <li>Занижают цену по телефону, потом «вылезают» доплаты</li>
+              <li>Нет чеков и отчётности за купленный материал</li>
+              <li>После оплаты могут пропасть и не брать трубку</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КАК МЫ РАБОТАЕМ -->
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <h2>4 простых шага до готового объекта</h2>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Заявка или звонок</h3>
+            <p>Описываете задачу, район и при желании присылаете 2–3 фото или видео.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Бесплатный выезд</h3>
+            <p>Мастер приезжает на участок, осматривает объект и отвечает на все вопросы.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Смета и договор</h3>
+            <p>Фиксируем объём, сроки и стоимость, при необходимости подбираем и закупаем материалы с чеками.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h3>Работа и гарантия</h3>
+            <p>Выполняем аккуратно и в срок, сдаём объект и даём гарантию.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Сколько стоят ваши работы?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Цена зависит от объёма, состояния конструкций и удалённости объекта. Точную смету называет мастер после бесплатного осмотра или по вашим фото/видео.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Занимаетесь ли вы закупкой материалов?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Да. Подберём и закупим все необходимые материалы, поможем не переплатить за лишнее, предоставим все чеки и полную отчётность.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Выезжаете ли вы в районы и другие области?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Да. Работаем по Кирову, Стрижам, Лянгасово и всей Кировской области. В соседние регионы выезжаем по договорённости на крупные объекты (срубы, бани, дома, большие кровли).</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">
+              <span>Работаете по договору?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">Да, фиксируем договорённости, сроки и гарантию в договоре, без предоплаты «в воздух».</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section id="contacts">
+      <div class="container">
+        <div class="contacts-box">
+          <div>
+            <h2 style="font-size:1.75rem; margin-bottom:10px;">Свяжитесь с нами напрямую</h2>
+            <p style="color:#cbd5e1; margin-bottom:18px;">
+              Киров, Стрижи, Лянгасово, Кировская область и соседние регионы по договорённости.
+              Пришлите фото объекта — так мы быстрее сориентируем по срокам и выезду.
+            </p>
+            <a href="tel:+79992251709" class="btn btn-primary js-phone-href">
+              Позвонить: <span class="js-phone-text">+7 (999) 225-17-09</span>
+            </a>
+          </div>
+
+          <div>
+            <strong style="color:#fcd34d; display:block; margin-bottom:6px;">Наши площадки и мессенджеры</strong>
+            <p style="color:#cbd5e1; font-size:0.9rem;">Смотрите свежие фото, отзывы и пишите там, где удобно:</p>
+            <div class="social-grid">
+              <a href="https://vk.ru/club244667512" target="_blank" rel="noopener" class="social-btn js-vk">Группа ВК</a>
+              <a href="https://t.me/Plotniki43" target="_blank" rel="noopener" class="social-btn js-tg">Telegram</a>
+              <a href="https://www.avito.ru/kirovskaya_oblast_kirov/predlozheniya_uslug/plotniki_stroiteli_krovelschiki_1293481310?utm_campaign=native&utm_medium=item_page_android&utm_source=soc_sharing" target="_blank" rel="noopener" class="social-btn js-avito">Мы на Авито</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Надёжные плотники — своя бригада без посредников. Киров и Кировская область.
+    </div>
+  </footer>
+
+  <!-- МОБИЛЬНАЯ ПЛАВАЮЩАЯ ПАНЕЛЬ -->
+  <div class="mobile-bar">
+    <a href="tel:+79992251709" class="btn btn-primary btn-sm js-phone-href">Позвонить</a>
+    <a href="#quiz" class="btn btn-outline btn-sm">Заявка с фото</a>
+  </div>
+
+  <!-- ЛАЙТБОКС -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Закрыть">×</button>
+      <div id="lightbox-media"></div>
+      <div class="lightbox-body">
+        <strong id="lightbox-title" style="display:block; font-size:1.1rem; margin-bottom:4px;"></strong>
+        <p id="lightbox-desc" style="color:#cbd5e1; font-size:0.95rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ====== НАСТРОЙКИ — ВАШИ ДАННЫЕ ======
+    const CONFIG = {
+      phoneDisplay: "+7 (999) 225-17-09",
+      phoneHref: "tel:+79992251709",
+      telegramUsername: "Plotniki43",
+      vkUrl: "https://vk.ru/club244667512",
+      avitoUrl: "https://www.avito.ru/kirovskaya_oblast_kirov/predlozheniya_uslug/plotniki_stroiteli_krovelschiki_1293481310?utm_campaign=native&utm_medium=item_page_android&utm_source=soc_sharing"
+    };
+    // ======================================
+
+    document.querySelectorAll(".js-phone-text").forEach(el => { el.textContent = CONFIG.phoneDisplay; });
+    document.querySelectorAll(".js-phone-href").forEach(el => { el.setAttribute("href", CONFIG.phoneHref); });
+    document.querySelectorAll(".js-vk").forEach(el => { el.setAttribute("href", CONFIG.vkUrl); });
+    document.querySelectorAll(".js-avito").forEach(el => { el.setAttribute("href", CONFIG.avitoUrl); });
+    document.querySelectorAll(".js-tg").forEach(el => { el.setAttribute("href", "https://t.me/" + CONFIG.telegramUsername); });
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Автоподбор расширения фото (.jpg / .jpeg / .png / .webp / верхний регистр) без надписей поверх
+    document.querySelectorAll(".work-photo img").forEach(img => {
+      const candidates = (img.getAttribute("data-candidates") || img.getAttribute("src") || "")
+        .split(",")
+        .map(s => s.trim())
+        .filter(Boolean);
+      let idx = 0;
+
+      img.addEventListener("error", () => {
+        idx += 1;
+        if (idx < candidates.length) {
+          img.src = candidates[idx];
+        } else {
+          img.style.display = "none";
+          const wrap = img.closest(".work-photo");
+          if (wrap) wrap.classList.add("is-missing");
+        }
+      });
+
+      img.addEventListener("load", () => {
+        img.style.display = "block";
+        const wrap = img.closest(".work-photo");
+        if (wrap) wrap.classList.remove("is-missing");
+      });
+    });
+
+    // Подстановка услуги из карточки в квиз
+    document.querySelectorAll(".js-pick-service").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const val = btn.getAttribute("data-service");
+        const select = document.getElementById("q-service");
+        if (val && select) select.value = val;
+      });
+    });
+
+    // Быстрый выбор района кнопками-чипами
+    document.querySelectorAll(".js-chip").forEach(chip => {
+      chip.addEventListener("click", () => {
+        const input = document.getElementById("q-area");
+        if (input) {
+          input.value = chip.getAttribute("data-area") || "";
+          input.focus();
+        }
+      });
+    });
+
+    function buildLeadMessage() {
+      const service = document.getElementById("q-service").value;
+      const area = document.getElementById("q-area").value.trim() || "не указан";
+      const urgency = document.getElementById("q-urgency").value;
+      const note = document.getElementById("q-note").value.trim();
+      let text = "Здравствуйте! Нужен осмотр / консультация.\n"
+        + "• Задача: " + service + "\n"
+        + "• Район: " + area + "\n"
+        + "• Сроки: " + urgency;
+      if (note) text += "\n• Детали: " + note;
+      return text;
+    }
+
+    function copyTextToClipboard(text, callback) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(callback).catch(() => fallbackCopy(text, callback));
+      } else {
+        fallbackCopy(text, callback);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      if (callback) callback();
+    }
+
+    document.getElementById("btn-send-vk").addEventListener("click", () => {
+      const text = buildLeadMessage();
+      const feedback = document.getElementById("copy-feedback");
+      copyTextToClipboard(text, () => {
+        feedback.textContent = "Текст заявки скопирован — вставьте его в сообщения группы ВК.";
+        setTimeout(() => { feedback.textContent = ""; }, 4500);
+      });
+      window.open(CONFIG.vkUrl, "_blank", "noopener");
+    });
+
+    document.getElementById("btn-send-tg").addEventListener("click", () => {
+      const msg = encodeURIComponent(buildLeadMessage());
+      window.open("https://t.me/" + CONFIG.telegramUsername + "?text=" + msg, "_blank", "noopener");
+    });
+
+    document.getElementById("btn-copy-msg").addEventListener("click", () => {
+      const text = buildLeadMessage();
+      const feedback = document.getElementById("copy-feedback");
+      copyTextToClipboard(text, () => {
+        feedback.textContent = "Текст скопирован — вставьте в ВК или Telegram.";
+        setTimeout(() => { feedback.textContent = ""; }, 3500);
+      });
+    });
+
+    // Фильтр галереи
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const workCards = document.querySelectorAll(".work-card");
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const cat = btn.getAttribute("data-filter");
+        workCards.forEach(card => {
+          const match = cat === "all" || card.getAttribute("data-cat") === cat;
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+
+    // Лайтбокс
+    const lightbox = document.getElementById("lightbox");
+    const lbMedia = document.getElementById("lightbox-media");
+    const lbTitle = document.getElementById("lightbox-title");
+    const lbDesc = document.getElementById("lightbox-desc");
+
+    workCards.forEach(card => {
+      card.addEventListener("click", () => {
+        lbTitle.textContent = card.getAttribute("data-title") || "";
+        lbDesc.textContent = card.getAttribute("data-desc") || "";
+        const img = card.querySelector("img");
+        lbMedia.innerHTML = "";
+        if (img && img.style.display !== "none" && img.complete && img.naturalWidth > 0) {
+          const clone = document.createElement("img");
+          clone.src = img.currentSrc || img.src;
+          clone.alt = img.alt || lbTitle.textContent;
+          clone.className = "lightbox-img";
+          lbMedia.appendChild(clone);
+        }
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+    document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
+    // Аккордеон FAQ
+    document.querySelectorAll(".faq-q").forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.parentElement.classList.toggle("open");
+      });
+    });
+  </script>
+</body>
+</html>
